@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tauobservatory"
+version = "1.0.0"
+description = "Zero-dependency offline Python launcher & SHA-256 verifier for TauObservatory v1.0.0: Air-gapped client-side 64-bit WebAssembly (i64.popcnt) workbench for Systemic Tau, RECD, Ordinal Information Limits, and Triadic Synergy."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [
+  {name = "Johel Padilla-Villanueva, DrPH", email = "joel.padilla2@upr.edu"}
+]
+keywords = [
+  "webassembly",
+  "systemic-tau",
+  "recd",
+  "early-warning-signals",
+  "ordinal-statistics",
+  "popcnt",
+  "workbench",
+  "offline-first",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Environment :: Web Environment",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.scripts]
+tauobservatory = "tauobservatory.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/johelpadilla/tauobservatory"
+Repository = "https://github.com/johelpadilla/tauobservatory"
+Archive = "https://doi.org/10.5281/zenodo.25028499"
+Community = "https://zenodo.org/communities/tau-sistemic/"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tauobservatory = ["assets/*.html", "assets/*.wasm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

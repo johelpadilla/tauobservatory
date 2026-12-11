@@ -1,0 +1,21 @@
+TauObservatory v1.0.0 — Zero-Install Client-Side WebAssembly Scientific Workbench
+Copyright 2026 Johel Padilla-Villanueva, DrPH (ORCID: 0000-0002-5797-6931)
+Department of Environmental Health, Graduate School of Public Health,
+Medical Sciences Campus, University of Puerto Rico, San Juan, PR, USA.
+
+This product includes the standalone air-gapped scientific HTML workbench
+(`TauObservatory_v1.0.0_Standalone_Offline.html`), the 602-byte 64-bit WebAssembly
+`i64.popcnt` bitwise contingency kernel (`public/taucore_kernel.wasm`), the
+TypeScript/React scientific engine (`src/`), and five SHA-256 verified multi-domain
+benchmark datasets (`public/datasets/`) developed by Johel Padilla-Villanueva, DrPH.
+
+Under Section 4(d) of the Apache License, Version 2.0, any derivative work,
+hosted web deployment, embedded clinical/environmental software module, or
+redistribution must retain this attribution notice.
+
+PATENT-FREE & DEFENSIVE DISCLOSURE PLEDGE:
+The author irrevocably dedicates the disclosed architectures, mathematical
+estimators, and WebAssembly bitwise contingency implementations as open,
+royalty-free prior art under Apache License 2.0 so that researchers, clinicians,
+educators, public-health agencies, and engineers worldwide may inspect, verify,
+and deploy them without patent encumbrance.
