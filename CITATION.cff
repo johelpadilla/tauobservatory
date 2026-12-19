@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use TauObservatory or its 64-bit WebAssembly i64.popcnt kernel, please cite it using the metadata below."
+type: software
+title: "TauObservatory: A Zero-Install, Air-Gapped Client-Side WebAssembly Workbench for Systemic Tau, Relational-Clock Early Warning, Ordinal Information Limits, and 64-Bit Bitwise Triadic Synergy"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: Apache-2.0
+doi: "10.5281/zenodo.25028499"
+url: "https://johelpadilla.github.io/tauobservatory/"
+repository-code: "https://github.com/johelpadilla/tauobservatory"
+authors:
+  - family-names: "Padilla-Villanueva"
+    given-names: "Johel"
+    orcid: "https://orcid.org/0000-0002-5797-6931"
+    email: "joel.padilla2@upr.edu"
+    affiliation: "Department of Environmental Health, Graduate School of Public Health, Medical Sciences Campus, University of Puerto Rico, San Juan, PR, USA"
+keywords:
+  - "TauObservatory"
+  - "Systemic Tau"
+  - "WebAssembly"
+  - "Air-Gapped Scientific Workbench"
+  - "Ordinal Early Warning"
+  - "POPCNT3"

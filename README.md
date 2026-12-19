@@ -1,11 +1,15 @@
 # `tauobservatory` — Zero-Install, Air-Gapped Client-Side 64-Bit WebAssembly Workbench
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-0B2545.svg)](https://opensource.org/licenses/Apache-2.0)
+[![SHA-256 & Pages CI](https://github.com/johelpadilla/tauobservatory/actions/workflows/ci_lean_and_pages.yml/badge.svg)](https://github.com/johelpadilla/tauobservatory/actions/workflows/ci_lean_and_pages.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25028499.svg)](https://doi.org/10.5281/zenodo.25028499)
 [![WebAssembly](https://img.shields.io/badge/WASM_1.0-602_B_i64.popcnt-B6862C.svg)](https://doi.org/10.5281/zenodo.25028499)
+[![Launch Live Workbench](https://img.shields.io/badge/Launch_Live_in_Browser-Air--Gapped_WASM-1E8449.svg)](https://johelpadilla.github.io/tauobservatory/)
 
 **Author:** Johel Padilla-Villanueva, DrPH (`ORCID: 0000-0002-5797-6931`)  
 Department of Environmental Health, Graduate School of Public Health, Medical Sciences Campus, University of Puerto Rico, San Juan, PR, USA (`joel.padilla2@upr.edu`)
+
+> **Launch Live in Browser (Zero Install, 100% Client-Side `CSP: connect-src 'none'`):** [**johelpadilla.github.io/tauobservatory**](https://johelpadilla.github.io/tauobservatory/)
 
 `tauobservatory` distributes and cryptographically verifies (**SHA-256**) the standalone offline scientific workbench **TauObservatory v1.0.0** (`DOI: 10.5281/zenodo.25028499`) with **zero external Python dependencies**:
 
